@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Rental Service</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f2f2f2;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #f39c12;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1502877338535-766e1452684a') no-repeat center center/cover;
+      height: 400px;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 40px;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px black;
+    }
+    .container {
+      padding: 20px;
+    }
+    .car-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+      padding: 15px;
+      margin: 20px 0;
+      display: flex;
+      align-items: center;
+    }
+    .car-card img {
+      width: 200px;
+      border-radius: 10px;
+      margin-right: 20px;
+    }
+    .car-card h3 {
+      margin: 0;
+      color: #2c3e50;
+    }
+    .car-card p {
+      margin: 5px 0;
+      color: #555;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #f39c12;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    .btn:hover {
+      background: #e67e22;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Car Rental Services</h1>
+    <p>Drive your dream car at affordable prices</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Cars</a>
+    <a href="#">Booking</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="hero">
+    Rent Your Car Now!
+  </div>
+
+  <div class="container">
+    <h2>Available Cars</h2>
+
+    <div class="car-card">
+      <img src="https://images.unsplash.com/photo-1605559424843-35283dc4d618" alt="Car 1">
+      <div>
+        <h3>BMW X5</h3>
+        <p>Luxury SUV with premium comfort and power.</p>
+        <p><strong>Price: ₹5000/day</strong></p>
+        <a href="#" class="btn">Book Now</a>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <img src="https://images.unsplash.com/photo-1619767886558-efdc04c61b01" alt="Car 2">
+      <div>
+        <h3>Audi A6</h3>
+        <p>Elegant sedan with advanced technology.</p>
+        <p><strong>Price: ₹4000/day</strong></p>
+        <a href="#" class="btn">Book Now</a>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888" alt="Car 3">
+      <div>
+        <h3>Toyota Innova</h3>
+        <p>Spacious family car, perfect for long trips.</p>
+        <p><strong>Price: ₹2500/day</strong></p>
+        <a href="#" class="btn">Book Now</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Car Rental Services. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
